@@ -1,0 +1,37 @@
+# ADB binaries
+adb/
+platform-tools/
+
+# Device backups and personal data
+backup/
+backups/
+*.apk
+*.apks
+*.xapk
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+miunlock-venv/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
